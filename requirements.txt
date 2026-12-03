@@ -2,5 +2,6 @@ streamlit
 pymupdf
 opencv-python-headless
 numpy
+scikit-image
 ezdxf
 Pillow
